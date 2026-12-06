@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="NaukriLink NEXAURA platform UI preview">
+  <defs>
+    <linearGradient id="nxBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="nxAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#nxBg)"/>
+  <circle cx="1080" cy="140" r="240" fill="#4f46e5" opacity="0.14"/>
+  <circle cx="200" cy="600" r="220" fill="#0ea5e9" opacity="0.10"/>
+
+  <!-- Main Frame -->
+  <rect x="64" y="48" width="1152" height="624" rx="24" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Navbar -->
+  <rect x="64" y="48" width="1152" height="74" rx="24" fill="#111827"/>
+  <rect x="64" y="98" width="1152" height="24" fill="#111827"/>
+  <rect x="104" y="69" width="34" height="34" rx="10" fill="url(#nxAccent)"/>
+  <text x="121" y="92" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#ffffff">N</text>
+  <text x="152" y="92" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">NEXAURA · NaukriLink</text>
+  <rect x="900" y="68" width="280" height="34" rx="17" fill="#1e1b4b" stroke="#4338ca"/>
+  <text x="1040" y="90" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#a5b4fc">HackShift Finals · E-Cell IIIT Delhi</text>
+
+  <!-- Hero Title -->
+  <text x="104" y="176" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#ffffff">Smarter Internships. Verified Opportunities.</text>
+  <text x="104" y="210" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" fill="#94a3b8">Statutory Company Verification (GSTIN / CIN / WHOIS) · Timed Skill Quizzes · AI Role Interviews · Mentorship</text>
+
+  <!-- Left Card: Verified Matching -->
+  <rect x="104" y="244" width="660" height="388" rx="18" fill="#1e293b" stroke="#334155"/>
+  <text x="136" y="286" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Explainable Internship Matching Engine</text>
+
+  <!-- Internship Item 1 -->
+  <rect x="136" y="310" width="596" height="132" rx="14" fill="#0f172a" stroke="#334155"/>
+  <text x="164" y="348" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Full-Stack Engineering Intern</text>
+  <text x="164" y="376" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#94a3b8">Verified Corporate Entity · GSTIN Checksum Passed · Domain Active</text>
+  <rect x="164" y="394" width="132" height="28" rx="14" fill="#064e3b"/>
+  <text x="230" y="413" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#34d399">✓ GSTIN &amp; CIN</text>
+  <rect x="308" y="394" width="132" height="28" rx="14" fill="#1e1b4b"/>
+  <text x="374" y="413" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#a5b4fc">94% SKILL MATCH</text>
+
+  <!-- Internship Item 2 -->
+  <rect x="136" y="462" width="596" height="138" rx="14" fill="#0f172a" stroke="#334155"/>
+  <text x="164" y="500" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">AI &amp; Backend Platform Intern</text>
+  <text x="164" y="528" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#94a3b8">PostgreSQL + Prisma · Weighted Skill Scoring · Direct Mentor Slots</text>
+  <rect x="164" y="548" width="150" height="28" rx="14" fill="#0c4a6e"/>
+  <text x="239" y="567" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#38bdf8">✓ WHOIS VERIFIED</text>
+  <rect x="326" y="548" width="144" height="28" rx="14" fill="#3b0764"/>
+  <text x="398" y="567" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#e9d5ff">AI INTERVIEW PASS</text>
+
+  <!-- Right Panel: Verification & AI Assessment -->
+  <rect x="792" y="244" width="384" height="184" rx="18" fill="url(#nxAccent)"/>
+  <text x="824" y="286" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#e0e7ff">TRUST &amp; VERIFICATION LAYER</text>
+  <text x="824" y="330" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" fill="#ffffff">29 Prisma Models</text>
+  <text x="824" y="364" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" fill="#e0e7ff">Mod-36 GSTIN · CIN · Audit Logs</text>
+  <text x="824" y="394" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#c7d2fe">Zero fake data · Live computed scores</text>
+
+  <rect x="792" y="448" width="384" height="184" rx="18" fill="#1e293b" stroke="#334155"/>
+  <text x="824" y="490" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#38bdf8">AI INTERVIEW &amp; MENTORSHIP</text>
+  <text x="824" y="530" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Structured Role Evals</text>
+  <text x="824" y="562" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#94a3b8">Timed skill quizzes + Claude evaluation</text>
+  <text x="824" y="592" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#94a3b8">Scheduled mentorship capacity guards</text>
+</svg>

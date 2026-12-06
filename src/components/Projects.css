@@ -1,12 +1,24 @@
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
   gap: 1.5rem;
 }
 
+.funprojects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 1.5rem;
+}
+
+.funprojects-grid--single {
+  grid-template-columns: minmax(0, clamp(320px, 55%, 510px));
+}
+
 @media (max-width: 768px) {
-  .projects-grid {
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  .projects-grid,
+  .funprojects-grid,
+  .funprojects-grid--single {
+    grid-template-columns: 1fr;
     gap: 1rem;
   }
 }

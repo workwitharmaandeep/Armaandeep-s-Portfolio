@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="E-OPD Virtual Queue System UI preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+
+  <!-- App Window -->
+  <rect x="64" y="48" width="1152" height="624" rx="24" fill="#ffffff" stroke="#bae6fd" stroke-width="2" filter="url(#cardShadow)"/>
+
+  <!-- Top Bar -->
+  <rect x="64" y="48" width="1152" height="76" rx="24" fill="#0f172a"/>
+  <rect x="64" y="100" width="1152" height="24" fill="#0f172a"/>
+  <circle cx="116" cy="86" r="14" fill="#0d9488"/>
+  <path d="M116 78v16M108 86h16" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <text x="144" y="92" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">E-OPD Virtual Queue System</text>
+  <rect x="860" y="69" width="320" height="34" rx="17" fill="#1e293b" stroke="#334155"/>
+  <text x="1020" y="91" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#38bdf8">E-Summit 2026 · 6th Position (NEXORA)</text>
+
+  <!-- Main Serving Card -->
+  <rect x="104" y="156" width="520" height="296" rx="18" fill="url(#accent)"/>
+  <text x="140" y="198" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#bae6fd" letter-spacing="1.5">NOW SERVING · GENERAL MEDICINE OPD</text>
+  <text x="140" y="294" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="88" font-weight="800" fill="#ffffff">#A-042</text>
+  <rect x="140" y="330" width="180" height="34" rx="17" fill="rgba(255,255,255,0.18)"/>
+  <text x="230" y="352" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#ffffff">Room 12 · Dr. Sharma</text>
+  <rect x="336" y="330" width="210" height="34" rx="17" fill="rgba(255,255,255,0.18)"/>
+  <text x="441" y="352" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#ffffff">Est. Wait: ~12 mins</text>
+  <text x="140" y="416" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" fill="#e0f2fe">Live Redis-synchronized token tracking across patient &amp; hospital displays</text>
+
+  <!-- Metrics Row Below Serving Card -->
+  <rect x="104" y="476" width="250" height="156" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="132" y="516" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#64748b">PATIENTS AHEAD</text>
+  <text x="132" y="576" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="52" font-weight="800" fill="#0f172a">04</text>
+  <text x="132" y="608" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#0d9488" font-weight="600">Updated live via WebSocket</text>
+
+  <rect x="374" y="476" width="250" height="156" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="402" y="516" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#64748b">AVG CONSULTATION</text>
+  <text x="402" y="576" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="52" font-weight="800" fill="#0f172a">6m</text>
+  <text x="402" y="608" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#0284c7" font-weight="600">Rolling hospital average</text>
+
+  <!-- Right Panel: Priority & Live Queue -->
+  <rect x="652" y="156" width="524" height="476" rx="18" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="684" y="198" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Upcoming Queue</text>
+  <rect x="1032" y="176" width="114" height="30" rx="15" fill="#dcfce7"/>
+  <text x="1089" y="196" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#166534">● LIVE SYNC</text>
+
+  <!-- Row 1 -->
+  <rect x="684" y="228" width="460" height="84" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="708" y="264" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#0f172a">#P-018</text>
+  <text x="708" y="292" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#64748b">Senior Citizen Fast-Track · Est. 4 mins</text>
+  <rect x="1008" y="254" width="112" height="30" rx="15" fill="#fef3c7"/>
+  <text x="1064" y="274" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#b45309">PRIORITY</text>
+
+  <!-- Row 2 -->
+  <rect x="684" y="328" width="460" height="84" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="708" y="364" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#0f172a">#A-043</text>
+  <text x="708" y="392" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#64748b">Standard Token · SMS Alert Active</text>
+  <rect x="1008" y="354" width="112" height="30" rx="15" fill="#e0f2fe"/>
+  <text x="1064" y="374" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0369a1">NEXT UP</text>
+
+  <!-- Row 3 -->
+  <rect x="684" y="428" width="460" height="84" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="708" y="464" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#0f172a">#A-044</text>
+  <text x="708" y="492" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#64748b">Standard Token · Tracked from Home</text>
+  <rect x="1008" y="454" width="112" height="30" rx="15" fill="#f1f5f9"/>
+  <text x="1064" y="474" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#475569">QUEUED</text>
+
+  <!-- Footer Note inside card -->
+  <rect x="684" y="532" width="460" height="72" rx="12" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="708" y="564" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">Built with Next.js 15, Express, PostgreSQL, Prisma &amp; Redis</text>
+  <text x="708" y="588" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#3b82f6">Ending pre-dawn physical hospital lines with transparent digital tokens</text>
+</svg>

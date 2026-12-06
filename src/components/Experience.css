@@ -1,11 +1,15 @@
 .experience-list {
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  gap: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+.experience-item {
+  overflow-wrap: break-word;
 }
 
 .experience-item h4 {
-  font-size: 1.125rem;
+  font-size: clamp(1.02rem, 0.95rem + 0.45vw, 1.125rem);
 }
 
 .company {
@@ -32,7 +36,7 @@ body.dark-mode .company {
 
 @media (max-width: 768px) {
   .company {
-    display: block; 
+    display: block;
     margin-left: 0;
     margin-top: 0.25rem;
   }

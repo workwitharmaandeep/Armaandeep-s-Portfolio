@@ -2,18 +2,20 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 90vh;
-  padding-top: 5rem;
-  gap: 4rem;
+  min-height: min(90dvh, 780px);
+  padding-top: clamp(5.25rem, 11vh, 6.75rem);
+  padding-bottom: 2rem;
+  gap: clamp(2rem, 5vw, 4rem);
 }
 
 .hero-content {
   flex: 1;
+  min-inline-size: 0;
   max-width: 600px;
 }
 
 .greeting {
-  font-size: 1.1rem;
+  font-size: clamp(0.9rem, 1.5vw, 1.1rem);
   color: #6b7280;
   text-transform: uppercase;
   letter-spacing: 2px;
@@ -23,38 +25,47 @@
 }
 
 .hero-name {
-  font-size: 4rem;
+  font-size: clamp(2.15rem, 1.2rem + 4.5vw, 4rem);
   line-height: 1.1;
   font-weight: 800;
   letter-spacing: -1.5px;
   color: #111;
   margin-bottom: 0.5rem;
+  text-wrap: balance;
 }
 
 .hero-role {
-  font-size: 1.5rem;
+  font-size: clamp(1.1rem, 0.85rem + 1.3vw, 1.5rem);
   font-weight: 400;
   color: #4b5563;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.25rem;
+  text-wrap: balance;
 }
 
 .hero-intro {
-  font-size: 1.125rem;
-  line-height: 1.8;
+  font-size: clamp(0.98rem, 0.9rem + 0.45vw, 1.125rem);
+  line-height: 1.75;
   color: #555;
-  margin-bottom: 2.5rem;
+  margin-bottom: clamp(1.75rem, 4vw, 2.5rem);
+  max-width: 60ch;
+  text-wrap: pretty;
 }
 
 .hero-actions {
   display: flex;
   align-items: center;
-  gap: 2rem;
+  flex-wrap: wrap;
+  gap: 1.25rem 2rem;
 }
 
 .btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 44px;
   background: #111;
   color: #fff;
-  padding: 0.8rem 2rem;
+  padding: 0.75rem 2rem;
   border-radius: 9999px;
   text-decoration: none;
   font-weight: 500;
@@ -64,15 +75,19 @@
 .btn-primary:hover {
   background: #333;
   transform: translateY(-2px);
-  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
 }
 
 .hero-socials {
   display: flex;
+  flex-wrap: wrap;
   gap: 1.5rem;
 }
 
 .hero-socials a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
   color: #111;
   text-decoration: none;
   font-weight: 500;
@@ -83,18 +98,21 @@
 .hero-socials a:hover {
   border-bottom-color: #111;
 }
+
 .hero-image-wrapper {
   flex: 1;
   position: relative;
   display: flex;
   justify-content: center;
   align-items: center;
+  min-inline-size: 0;
 }
 
 .image-backdrop {
   position: absolute;
-  width: 300px;
-  height: 300px;
+  width: clamp(190px, 44vw, 300px);
+  height: auto;
+  aspect-ratio: 1 / 1;
   background: linear-gradient(135deg, #e0e7ff 0%, #f3e8ff 100%);
   border-radius: 50%;
   z-index: 1;
@@ -102,12 +120,13 @@
 }
 
 .hero-image {
-  width: 320px;
-  height: 320px;
+  width: clamp(200px, 46vw, 320px);
+  height: auto;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
   border-radius: 2rem;
   z-index: 2;
-  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
   transform: rotate(2deg);
   transition: transform 0.5s ease;
 }
@@ -115,27 +134,76 @@
 .hero-image:hover {
   transform: rotate(0deg) scale(1.02);
 }
-body.dark-mode .hero-name, body.dark-mode .hero-socials a { color: #fff; }
-body.dark-mode .hero-socials a:hover { border-bottom-color: #fff; }
-body.dark-mode .hero-role { color: #a3a3a3; }
-body.dark-mode .hero-intro { color: #d4d4d4; }
-body.dark-mode .btn-primary { background: #fff; color: #111; }
-body.dark-mode .btn-primary:hover { background: #e5e5e5; }
-body.dark-mode .image-backdrop { background: linear-gradient(135deg, #3730a3 0%, #6b21a8 100%); opacity: 0.5; }
+
+body.dark-mode .hero-name,
+body.dark-mode .hero-socials a {
+  color: #fff;
+}
+
+body.dark-mode .hero-socials a:hover {
+  border-bottom-color: #fff;
+}
+
+body.dark-mode .hero-role {
+  color: #a3a3a3;
+}
+
+body.dark-mode .hero-intro {
+  color: #d4d4d4;
+}
+
+body.dark-mode .btn-primary {
+  background: #fff;
+  color: #111;
+}
+
+body.dark-mode .btn-primary:hover {
+  background: #e5e5e5;
+}
+
+body.dark-mode .image-backdrop {
+  background: linear-gradient(135deg, #3730a3 0%, #6b21a8 100%);
+  opacity: 0.5;
+}
+
 @media (max-width: 900px) {
   .hero {
     flex-direction: column-reverse;
     text-align: center;
     justify-content: center;
-    padding-top: 6rem;
-    gap: 3rem;
+    min-height: auto;
+    padding-top: clamp(5.25rem, 12vw, 6.25rem);
+    padding-bottom: 2.5rem;
+    gap: 2rem;
   }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-intro {
+    margin-inline: auto;
+  }
+
   .hero-actions {
     flex-direction: column;
     justify-content: center;
-    gap: 1.5rem;
+    gap: 1rem;
   }
-  .hero-name { font-size: 3rem; }
-  .image-backdrop { width: 250px; height: 250px; }
-  .hero-image { width: 250px; height: 250px; }
+
+  .hero-socials {
+    justify-content: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-primary,
+  .hero-image {
+    transition: none;
+  }
+
+  .btn-primary:hover,
+  .hero-image:hover {
+    transform: none;
+  }
 }
