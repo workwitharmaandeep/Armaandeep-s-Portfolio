@@ -81,11 +81,11 @@ export const portfolioData = {
       backendGithub: "https://github.com/workwitharmaandeep/eventconnector-backend"
     },
     {
-      id: "anureet",
-      title: "Anureet — Local AI Agent System",
-      image: "/projects/anureet.svg",
-      description: "Privacy-first local AI desktop and multilingual voice assistant powered by Ollama. Combines a sub-50ms fast intent router, SQLite + FTS5 persistent memory, offline Faster-Whisper/Vosk speech recognition, a floating Windows HUD avatar widget, desktop/app automation, a FastAPI/WebSocket dashboard, and a Telegram gateway.",
-      tech: ["Python", "Ollama", "FastAPI", "WebSockets", "Faster-Whisper"],
+      id: "sangam",
+      title: "Sangam — Hybrid AI Agent System",
+      image: "/projects/sangam.svg",
+      description: "Hybrid Gemini AI and offline Ollama desktop and multilingual voice assistant (English, Hindi, Hinglish, Punjabi) using the Google Gen AI SDK (Interactions API) with automatic local failover and Private Offline Mode. Combines a sub-50ms fast intent router, SQLite + FTS5 memory, offline Faster-Whisper/Vosk STT, neural screen perception, a floating 3D desktop HUD widget, desktop/app automation, a FastAPI/WebSocket dashboard, and a Telegram gateway.",
+      tech: ["Python", "Gemini AI", "Ollama", "FastAPI", "WebSockets", "Faster-Whisper"],
       github: "https://github.com/workwitharmaandeep/anureet-personal-ai-assistant"
     },
     {
